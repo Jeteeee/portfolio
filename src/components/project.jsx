@@ -27,10 +27,10 @@ const projects = [
   },
   {
     id: 4,
-    title: "KarsaLoka: Connecting Efforts, Creating Impact (Hackathon Project) - On Progress",
+    title: "KarsaLoka: Connecting Efforts, Creating Impact (Hackathon Project) - Finished",
     image: Project4,
     desc: "KarsaLoka, serves as a solution to the challenges faced by UMKM in Indonesia. As a centralized digital platform designed to integrate all the essential needs for UMKM businesses to grow within a single digital ecosystem, it helps business owners carry out their operations more efficiently and effectively.",
-    github: "https://www.figma.com/design/Sjd0JQSII2QfrKaLOPPJKv/KarsaLoka?node-id=0-1&p=f&m=draw"
+    github: "https://karsa-loka.vercel.app/home"
   }
 ];
 
